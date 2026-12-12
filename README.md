@@ -1,5 +1,8 @@
 ## 📄 **README.md**
 
+**Live demo:** https://one-portfolio-mern.onrender.com (free Render plan, so the first load can take about a minute)
+
+
 ````markdown
 # Khurram Rashid - Personal Portfolio Website 
 
